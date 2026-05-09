@@ -1,0 +1,15 @@
+﻿,Model 1_OR,Model 1_p,Model 2_OR,Model 2_p,Model 3_OR,Model 3_p,Model 4_OR,Model 4_p
+Intercept,0.853,0.003,0.407,<0.001,0.187,<0.001,0.186,<0.001
+C(country)[T.China],2.225,<0.001,3.135,<0.001,3.628,<0.001,3.575,<0.001
+C(country)[T.Netherlands],2.089,<0.001,1.885,<0.001,1.758,<0.001,1.746,<0.001
+C(education_group)[T.Medium],,,1.459,<0.001,1.481,<0.001,1.453,<0.001
+C(education_group)[T.High],,,3.062,<0.001,2.984,<0.001,2.933,<0.001
+internet_use_reversed,,,1.041,0.036,1.064,0.002,,
+C(gender)[T.Female],,,,,1.053,0.357,1.053,0.355
+C(income_group)[T.Medium],,,,,1.314,<0.001,1.301,<0.001
+C(income_group)[T.High],,,,,1.657,<0.001,1.669,<0.001
+age,,,,,1.008,<0.001,1.009,<0.001
+C(internet_use_label)[T.Less often],,,,,,,1.223,0.073
+C(internet_use_label)[T.Monthly],,,,,,,1.626,<0.001
+C(internet_use_label)[T.Weekly],,,,,,,1.393,<0.001
+C(internet_use_label)[T.Daily],,,,,,,1.304,0.002

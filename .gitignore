@@ -1,0 +1,18 @@
+# Raw data
+data/
+*.dta
+*.sav
+*.por
+output/wvs_china_germany_netherlands_clean.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log

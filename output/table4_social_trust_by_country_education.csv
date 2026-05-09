@@ -1,0 +1,10 @@
+﻿country,education_group,social_trust_mean,valid_n
+China,High,0.7818181818181819,660
+China,Low,0.5870494807574832,1637
+China,Medium,0.6925329428989752,683
+Germany,High,0.6135458167330677,502
+Germany,Low,0.25,168
+Germany,Medium,0.4079110012360939,809
+Netherlands,High,0.7429805615550756,926
+Netherlands,Low,0.4461538461538462,325
+Netherlands,Medium,0.5169491525423728,590

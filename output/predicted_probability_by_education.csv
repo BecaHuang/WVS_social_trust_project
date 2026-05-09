@@ -1,0 +1,4 @@
+﻿education_group,internet_use_label,country,age,gender,income_group,predicted_probability
+Low,Daily,Germany,48.87735215053763,Male,Medium,0.3294236686289825
+Medium,Daily,Germany,48.87735215053763,Male,Medium,0.41651669921811074
+High,Daily,Germany,48.87735215053763,Male,Medium,0.5903081322373697
